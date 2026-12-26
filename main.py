@@ -10,6 +10,7 @@ sys.path.append(os.path.join(parent_folder_path, 'plugin'))
 
 from flowlauncher import FlowLauncher
 import subprocess
+from window_control import close_all_windows
 
 class WinsFlow(FlowLauncher):
 
@@ -20,7 +21,7 @@ class WinsFlow(FlowLauncher):
         elif query == "max":
             subprocess.run(f"nircmd.exe win max alltopnodesktop")
         elif query == "close":
-            subprocess.run(f"nircmd.exe win close alltopnodesktop")
+            self.Close()
         else:
             results.append({
                     "Title": "Click to Minimize all windows",
@@ -45,7 +46,7 @@ class WinsFlow(FlowLauncher):
     def max(self):
         subprocess.run(f"nircmd.exe win max alltopnodesktop") 
     def Close(self):
-        subprocess.run(f"nircmd.exe win close alltopnodesktop") 
+        close_all_windows()
 
 if __name__ == "__main__":
     WinsFlow()
