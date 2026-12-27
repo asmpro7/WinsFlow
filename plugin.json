@@ -4,7 +4,7 @@
     "Name": "WinsFlow",
     "Description": "Plugin to control your windows",
     "Author": "Ahmed ElSaeed",
-    "Version": "1.0.0",
+    "Version": "1.1.0",
     "Language": "python",
     "Website": "https://github.com/asmpro7/WinsFlow",
     "IcoPath": "Images\\app.png",
