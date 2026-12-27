@@ -29,5 +29,5 @@
 <li>You can choose form results to minimize, maximize or close all opening windows</li>
 <li>You can use "wn min" to Minimize all windows </li>
 <li>You can use "wn max" to Maximize all windows </li>
-<li>You can use "wn close" to Close all windows </li>
+<li>You can use "wn close" to close visible application windows. Flow Launcher and the Windows shell are preserved. Windows whose process cannot be identified are skipped. </li>
 </ul>
